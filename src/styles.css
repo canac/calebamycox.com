@@ -5,10 +5,6 @@ html {
   line-height: 1.5;
 }
 
-body {
-  line-height: inherit;
-}
-
 * {
   box-sizing: border-box;
 }
@@ -32,6 +28,7 @@ body {
   --cru-yellow: #ffcf07;
 
   font-family: "Source Sans Pro", sans-serif;
+  line-height: inherit;
 }
 
 h1,
@@ -46,6 +43,17 @@ h2 {
 
 h2 {
   padding-bottom: 1rem;
+}
+
+footer {
+  h2 {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+
+  a {
+    color: var(--cru-yellow);
+  }
 }
 
 .dark {
@@ -121,13 +129,13 @@ header {
     padding-top: 2rem;
 
     @media (width >= 640px) {
-      width: 66.666667%;
+      width: 66.6667%;
     }
 
     @media (width >= 768px) {
       align-self: auto;
 
-      width: 33.333333%;
+      width: 33.3333%;
       padding-top: 2rem;
       padding-bottom: 2rem;
       padding-left: 2rem;
@@ -173,14 +181,14 @@ header {
     height: 100%;
 
     @media (width >= 640px) {
-      width: 66.666667%;
+      width: 66.6667%;
     }
 
     @media (width >= 768px) {
       align-self: auto;
       width: 50%;
       padding: 2rem;
-      padding-left: 0px;
+      padding-left: 0;
     }
   }
 }
@@ -217,16 +225,5 @@ header {
         align-self: center;
       }
     }
-  }
-}
-
-footer {
-  h2 {
-    font-size: 1.125rem;
-    line-height: 1.75rem;
-  }
-
-  a {
-    color: var(--cru-yellow);
   }
 }
