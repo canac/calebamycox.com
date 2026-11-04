@@ -15,22 +15,17 @@
   "author": "Caleb Cox <canac@users.noreply.github.com>",
   "scripts": {
     "build": "parcel build src/index.html",
-    "dev": "parcel src/index.html",
+    "dev": "parcel serve src/index.html",
     "lint": "stylelint src/styles.css",
     "lint:fix": "stylelint src/styles.css --fix",
     "prettier": "prettier --check .",
     "prettier:fix": "prettier --write ."
   },
   "devDependencies": {
-    "parcel": "^2.16.4",
+    "parcel": "^3.0.0-alpha.2",
     "prettier": "^3.2.5",
     "stylelint": "^16.26.1",
     "stylelint-config-idiomatic-order": "^10.0.0"
   },
-  "browserslist": "> 0.5%, last 2 versions, not dead",
-  "@parcel/transformer-css": {
-    "drafts": {
-      "nesting": true
-    }
-  }
+  "browserslist": "> 0.5%, last 2 versions, not dead"
 }

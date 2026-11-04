@@ -85,7 +85,7 @@ body > * {
 header {
   height: 100vh;
   padding-top: calc(clamp(45vh, 30vw, 100vh - 8rem));
-  background: fixed top/cover url("/img/header.jpg");
+  background: fixed top/cover url("./img/header.jpg");
   color: white;
   text-align: center;
 
